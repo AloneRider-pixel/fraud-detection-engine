@@ -1,5 +1,5 @@
 from fraud_engine.data import generate
-from fraud_engine.features import FEATURES, MemoryVelocityStore, build_matrix, build_vector
+from fraud_engine.features import FEATURES, MemoryVelocityStore, build_vector
 
 
 def tx(**kw):
