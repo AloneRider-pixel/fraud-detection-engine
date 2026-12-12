@@ -1,6 +1,6 @@
 # Fraud Detection Engine
 
-A real-time transaction scoring service: FastAPI, rolling-window velocity features
+A transaction scoring service: FastAPI, rolling-window velocity features
 (in-memory or Redis), an XGBoost model served through ONNX Runtime, and an audit log.
 
 ```
